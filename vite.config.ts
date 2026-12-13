@@ -1,4 +1,3 @@
-
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import fs from 'fs';
@@ -7,8 +6,8 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   return {
-    // GitHub repository name
-    base: '/sanjana-portfolio/',
+    // Must match the GitHub repository name exactly (two dashes)
+    base: '/sanjana--portfolio/',
 
     plugins: [
       react(),
